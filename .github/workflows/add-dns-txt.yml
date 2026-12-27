@@ -32,6 +32,7 @@ jobs:
   txt:
     name: TXT ${{ inputs.name }}
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     env:
       CF_API: https://api.cloudflare.com/client/v4
       TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
