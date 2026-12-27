@@ -39,5 +39,10 @@
     "node-html-parser": "^9.0.1",
     "pdfkit": "^0.19.1",
     "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "svgo": {
+      "css-select": "^7.0.0"
+    }
   }
 }
